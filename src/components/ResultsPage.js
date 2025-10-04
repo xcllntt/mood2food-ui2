@@ -90,26 +90,18 @@ const ResultsPage = () => {
 
           {showOrderOptions[index] && (
             <div className="order-options">
-              <a 
-                href="#" 
+              <button 
                 className="order-option"
-                onClick={(e) => {
-                  e.preventDefault();
-                  handleOrderPlatform('chowdeck', suggestion.name);
-                }}
+                onClick={() => handleOrderPlatform('chowdeck', suggestion.name)}
               >
                 Order on Chowdeck
-              </a>
-              <a 
-                href="#" 
+              </button>
+              <button 
                 className="order-option"
-                onClick={(e) => {
-                  e.preventDefault();
-                  handleOrderPlatform('glovo', suggestion.name);
-                }}
+                onClick={() => handleOrderPlatform('glovo', suggestion.name)}
               >
                 Order on Glovo
-              </a>
+              </button>
             </div>
           )}
         </div>
